@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محتوى عين للنشاط الطلابي</title>
+    <!-- استيراد خط تجوال و كايرو من جوجل فونتس -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- مكتبة Tailwind CSS للتصميم -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- مكتبة FontAwesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #0f766e 0%, #064e3b 100%);
+            /* خلفية متحركة هادئة */
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .btn-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn-hover:hover {
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        /* أنيميشن خاص للإصبع */
+        @keyframes tap {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .finger-anim {
+            animation: tap 1.5s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+
+    <!-- الحاوية الرئيسية -->
+    <div class="glass-card w-full max-w-md rounded-3xl overflow-hidden relative">
+        
+        <!-- الزخرفة العلوية -->
+        <div class="h-3 bg-gradient-to-r from-teal-400 via-emerald-500 to-green-600"></div>
+
+        <div class="p-8 text-center">
+            
+            <!-- أيقونة الشعار -->
+            <div class="w-20 h-20 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4 shadow-inner">
+                <i class="fas fa-graduation-cap text-3xl text-emerald-600"></i>
+            </div>
+
+            <!-- العنوان -->
+            <h1 class="text-2xl font-bold text-gray-800 mb-2">محتوى عين للنشاط الطلابي</h1>
+            <p class="text-gray-500 text-sm mb-8">بوابة الوصول السريع للأنشطة والفعاليات</p>
+
+            <!-- قائمة الروابط -->
+            <div class="space-y-4">
+
+                <!-- الرابط الأول: برامج مجالات النشاط (مميز بالإصبع) -->
+                <a href="https://www.ien.edu.sa/?choice=2#/generalactivities/" target="_blank" class="group relative block w-full">
+                    <div class="absolute -left-2 -top-2 z-20 hidden md:block">
+                        <span class="flex h-3 w-3">
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-3 w-3 bg-red-500"></span>
+                        </span>
+                    </div>
+                    
+                    <div class="btn-hover bg-gradient-to-r from-emerald-600 to-teal-600 text-white p-4 rounded-xl flex items-center justify-between relative overflow-hidden shadow-lg border border-emerald-500">
+                        <div class="flex items-center gap-3 z-10">
+                            <div class="bg-white/20 p-2 rounded-lg">
+                                <i class="fas fa-shapes text-lg"></i>
+                            </div>
+                            <span class="font-bold text-lg">برامج مجالات النشاط</span>
+                        </div>
+                        
+                        <!-- أيقونة الإصبع المتحركة -->
+                        <div class="finger-anim z-10 bg-white text-emerald-600 w-10 h-10 rounded-full flex items-center justify-center shadow-md">
+                            <i class="fas fa-hand-pointer text-xl transform rotate-180 md:rotate-0"></i> <!-- تدوير للأجهزة المختلفة -->
+                        </div>
+
+                        <!-- خلفية زخرفية -->
+                        <div class="absolute right-0 top-0 w-24 h-24 bg-white/10 rounded-full -mr-10 -mt-10 blur-xl"></div>
+                    </div>
+                </a>
+
+                <!-- الرابط الثاني: الأيام والمناسبات العالمية -->
+                <a href="https://www.ien.edu.sa/?choice=2#/generalactivities/62/" target="_blank" class="block w-full">
+                    <div class="btn-hover bg-white text-gray-700 hover:text-emerald-700 hover:border-emerald-300 p-4 rounded-xl flex items-center gap-4 shadow-md border border-gray-100 group">
+                        <div class="bg-blue-50 text-blue-500 group-hover:bg-blue-100 p-2 rounded-lg transition-colors">
+                            <i class="fas fa-globe-americas text-xl"></i>
+                        </div>
+                        <span class="font-semibold text-lg">الأيام والمناسبات العالمية</span>
+                        <i class="fas fa-chevron-left mr-auto text-gray-300 group-hover:text-emerald-500 transition-colors"></i>
+                    </div>
+                </a>
+
+                <!-- الرابط الثالث: الفترات اللاصفية -->
+                <a href="https://www.ien.edu.sa/?choice=2#/generalactivities/7" target="_blank" class="block w-full">
+                    <div class="btn-hover bg-white text-gray-700 hover:text-emerald-700 hover:border-emerald-300 p-4 rounded-xl flex items-center gap-4 shadow-md border border-gray-100 group">
+                        <div class="bg-orange-50 text-orange-500 group-hover:bg-orange-100 p-2 rounded-lg transition-colors">
+                            <i class="fas fa-clock text-xl"></i>
+                        </div>
+                        <span class="font-semibold text-lg">الفترات اللاصفية</span>
+                        <i class="fas fa-chevron-left mr-auto text-gray-300 group-hover:text-emerald-500 transition-colors"></i>
+                    </div>
+                </a>
+
+            </div>
+
+            <!-- الفوتر: اسم المصمم -->
+            <div class="mt-10 pt-6 border-t border-gray-100">
+                <div class="flex items-center justify-center gap-2 text-gray-400 text-sm font-medium">
+                    <i class="fas fa-paint-brush text-xs"></i>
+                    <span>تصميم : أيمن الحربي</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
